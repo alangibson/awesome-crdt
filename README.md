@@ -176,6 +176,7 @@ A collection of awesome CRDT resources
 - [Ama.CRDT: A C# .NET 10 high-performance, Native AOT-ready library using CRDTs](https://github.com/phaetto/Ama.CRDT)
 - [Velt: collaboration SDK providing Yjs-based CRDT stores (array, map, text, XML) with hosted sync, presence and offline editing](https://velt.dev)
 - [Loro: CRDT library inspired by Event Graph Walker (for Rust, JavaScript and Swift)](https://www.loro.dev/)
+- [Pulsify: typed CRDT documents for TypeScript, where one schema gives the type, runtime validation and binary layout; includes lazy schema migrations, rich text, and sync stores for PostgreSQL and SQLite](https://github.com/Gin-Quin/pulsify)
 
 #### Toy Implementations
 
