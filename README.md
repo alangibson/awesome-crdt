@@ -176,6 +176,7 @@ A collection of awesome CRDT resources
 - [Ama.CRDT: A C# .NET 10 high-performance, Native AOT-ready library using CRDTs](https://github.com/phaetto/Ama.CRDT)
 - [Velt: collaboration SDK providing Yjs-based CRDT stores (array, map, text, XML) with hosted sync, presence and offline editing](https://velt.dev)
 - [Loro: CRDT library inspired by Event Graph Walker (for Rust, JavaScript and Swift)](https://www.loro.dev/)
+- [fibrine: A CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle sync) whose merge laws are proven in-language](https://github.com/elcoosp/fibrine)
 
 #### Toy Implementations
 
